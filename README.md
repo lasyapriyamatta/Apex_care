@@ -19,3 +19,11 @@ A full-stack web application that allows patients to book doctor appointments wi
 2. Run `npm install`
 3. Start server using `npm start`
 4. Open client HTML files in browser
+
+## Author
+Matta Lasya Priya - ECE
+Github - https://github.com/lasyapriyamatta
+
+Follow me on Linkedin for more updates : https://www.linkedin.com/in/lasya-priya-matta-54ba07258/
+
+
