@@ -1,0 +1,20 @@
+<h2>Admin Dashboard</h2>
+<button onclick="load()">View Appointments</button>
+<ul id="list"></ul>
+
+<script>
+function load() {
+  fetch("http://localhost:5000/api/admin/appointments", {
+    headers: {
+      "Authorization": localStorage.getItem("token")
+    }
+  })
+  .then(res => res.json())
+  .then(data => {
+    list.innerHTML = "";
+    data.forEach(a => {
+      list.innerHTML += `<li>Appointment ID: ${a.id} | Status: ${a.status}</li>`;
+    });
+  });
+}
+</script>

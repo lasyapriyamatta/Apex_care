@@ -1,0 +1,20 @@
+<h2>Book Appointment</h2>
+<button onclick="book()">Confirm Booking</button>
+
+<script>
+function book() {
+  fetch("http://localhost:5000/api/appointments/book", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": localStorage.getItem("token")
+    },
+    body: JSON.stringify({
+      doctor_id: 1,
+      date: "2026-02-01"
+    })
+  })
+  .then(res => res.json())
+  .then(data => alert(data.message));
+}
+</script>
